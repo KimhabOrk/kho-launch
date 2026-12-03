@@ -1,6 +1,7 @@
 import { Analytics } from '@vercel/analytics/next'
 import { Cormorant_Garamond } from 'next/font/google'
 import type { Metadata, Viewport } from 'next'
+import { GoogleTagManager } from '@next/third-parties/google'
 import './globals.css'
 
 const editorial = Cormorant_Garamond({
@@ -226,6 +227,7 @@ export default function RootLayout({
 } > ) {
   return (
     <html lang="en">
+      <GoogleTagManager gtmId="GTM-5D88KL3F" />
       <body className={`antialiased font-sans text-[clamp(0.875rem,1vw,1rem)] ${editorial.variable}`}>
         {children}
         {process.env.NODE_ENV === 'production' && <Analytics />}
