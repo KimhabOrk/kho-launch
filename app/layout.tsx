@@ -41,7 +41,7 @@ export const metadata: Metadata = {
       width: 1200,
       height: 680,
     },
-    url: "https://kimhabork.com",
+    url: "https://www.kimhabork.com",
     locale: "en_US",
     type: "website",
   },
