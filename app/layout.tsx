@@ -1,22 +1,14 @@
 import { Analytics } from '@vercel/analytics/next'
-//import { Cormorant_Garamond } from 'next/font/google'
-import { Gloock } from 'next/font/google'
+import { Cormorant_Garamond } from 'next/font/google'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
-const editorial = Gloock({
+const editorial = Cormorant_Garamond({
   variable: '--font-editorial',
   subsets: ['latin'],
   weight: ['300', '400'],
   display: 'swap',
 })
-
-// const editorial = Cormorant_Garamond({
-//  variable: '--font-editorial',
-//  subsets: ['latin'],
-//  weight: ['300', '400'],
-//  display: 'swap',
-//})
 
 export const metadata: Metadata = {
   title: {

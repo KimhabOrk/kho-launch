@@ -9,7 +9,7 @@ export function ComingSoonHero() {
         </div>
         <h1
           id="coming-title"
-          className="m-0 py-2 my-6 lg:my-8 xl:my-10 font-(family-name:--font-editorial) text-[clamp(2.5rem,0.29rem+11.88vw,8.4375rem)] leading-[0.78] font-normal tracking-[0.015em] text-foreground"
+          className="m-0 py-2 my-6 lg:my-8 xl:my-10 font-(family-name:--font-editorial) text-[clamp(3rem,16vw,11rem)] leading-[0.78] font-light tracking-[0.015em] text-foreground"
         >
           <span className="block">COMING</span>
           <span className="mt-[0.09em] block">SOON</span>
@@ -18,7 +18,7 @@ export function ComingSoonHero() {
           Affordable luxury womenswear
         </p>
         <a
-          className="mt-8 font-semibold inline-flex min-h-[54px] min-w-[190px] items-center justify-center border border-foreground/50 bg-card/75 px-7 font-sans text-[clamp(0.625rem,1vw,0.75rem)] tracking-[0.2em] text-foreground transition-colors duration-300 hover:border-foreground hover:bg-foreground hover:text-background focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-4 motion-reduce:transition-none"
+          className="mt-8 font-semibold inline-flex min-h-[54px] min-w-[190px] items-center justify-center border border-foreground/50 bg-[#540C20]/75 px-7 font-sans text-[clamp(0.625rem,1vw,0.75rem)] tracking-[0.2em] text-foreground transition-colors duration-300 hover:border-foreground hover:bg-foreground hover:text-background focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-4 motion-reduce:transition-none"
           href="#newsletter-title"
         >
           GET NOTIFIED
