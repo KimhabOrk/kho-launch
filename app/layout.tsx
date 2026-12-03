@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     siteName: "KIMHAB ORK - Affordable Luxury Fashion",
     description: "Discover KIMHAB ORK, an affordable luxury womenswear brand offering unique, high-quality designs and fabrics.",
     images: {
-      url: "https://ik.imagekit.io/digimoda/assets/media/og.webp",
+      url: "https://i.ibb.co/5xvqtHmg/kho-og.png",
       width: 1200,
       height: 680,
     },
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     creator: "@kimhabork_official",
     description: "Discover KIMHAB ORK, an affordable luxury womenswear brand offering unique, high-quality designs and fabrics.",
-    images: ["https://ik.imagekit.io/digimoda/assets/media/og.webp"],
+    images: ["https://i.ibb.co/5xvqtHmg/kho-og.png"],
   },
   alternates: {
     canonical: "https://www.kimhabork.com",
