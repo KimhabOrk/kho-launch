@@ -5,7 +5,7 @@ import { SiteFooter } from '@/components/site-footer'
 
 export default function Page() {
   return (
-    <main className="relative min-h-svh overflow-hidden bg-background text-foreground">
+    <main className="relative min-h-screen overflow-hidden bg-background text-foreground">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 hidden bg-[url('/background.jpeg')] bg-cover bg-center opacity-[var(--satin-opacity)] brightness-[var(--satin-brightness)] saturate-[var(--satin-saturation)] md:block"

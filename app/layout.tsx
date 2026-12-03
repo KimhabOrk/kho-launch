@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     template: "%s || KIMHAB ORK - Affordable Luxury Fashion",
     default: "KIMHAB ORK - Affordable Luxury Fashion",
   },
-  description: "Discover KIMHAB ORK, an affordable luxury womenswear brand offering unique, high-quality designs and fabrics.",
+  description: "Discover KIMHAB ORK is an affordable luxury womenswear brand designed and made in Cambodia, empowering bold, elegant women with high-quality designs.",
   authors: [{ name: "KIMHAB ORK - Affordable Luxury Fashion" }],
   referrer: "origin-when-cross-origin",
   applicationName: "KIMHAB ORK - Affordable Luxury Fashion",
@@ -43,9 +43,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "KIMHAB ORK - Affordable Luxury Fashion",
     siteName: "KIMHAB ORK - Affordable Luxury Fashion",
-    description: "Discover KIMHAB ORK, an affordable luxury womenswear brand offering unique, high-quality designs and fabrics.",
+    description: "Discover KIMHAB ORK is an affordable luxury womenswear brand designed and made in Cambodia, empowering bold, elegant women with high-quality designs.",
     images: {
-      url: "https://i.ibb.co/5xvqtHmg/kho-og.png",
+      url: "https://kimhabork.com/kho-og.png",
       width: 1200,
       height: 680,
     },
@@ -56,8 +56,8 @@ export const metadata: Metadata = {
   twitter: {
     title: "KIMHAB ORK - Affordable Luxury Fashion",
     card: "summary_large_image",
-    creator: "@kimhabork_official",
-    description: "Discover KIMHAB ORK, an affordable luxury womenswear brand offering unique, high-quality designs and fabrics.",
+    creator: "@kimhab_ork",
+    description: "Discover KIMHAB ORK is an affordable luxury womenswear brand designed and made in Cambodia, empowering bold, elegant women with high-quality designs.",
     images: ["https://i.ibb.co/5xvqtHmg/kho-og.png"],
   },
   alternates: {
