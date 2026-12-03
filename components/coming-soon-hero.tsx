@@ -4,17 +4,17 @@ export function ComingSoonHero() {
       <div className="flex flex-1 flex-col items-center justify-center px-4 pt-4 pb-16 text-center sm:px-6 lg:px-8 md:pb-20">
         <div className="flex items-center gap-2 text-[clamp(0.625rem,0.449rem+0.75vw,1.125rem)] tracking-[0.24em] text-foreground">
           <span aria-hidden="true" className="h-px w-6 shrink-0 bg-foreground/50" />
-          <p className="m-0 leading-none">A NEW ERA OF LUXURY FASHION</p>
+          <p className="m-0 leading-none uppercase">A New Era Of Luxury Fashion</p>
           <span aria-hidden="true" className="h-px w-6 shrink-0 bg-foreground/50" />
         </div>
         <h1
           id="coming-title"
-          className="m-0 py-2 my-6 lg:my-8 xl:my-10 font-(family-name:--font-editorial) text-[clamp(3rem,16vw,11rem)] leading-[0.78] font-light tracking-[0.015em] text-foreground"
+          className="m-0 py-2 my-6 lg:my-8 xl:my-10 font-(family-name:--font-editorial) text-[clamp(2.5rem,0.29rem+11.88vw,8.4375rem)] leading-[0.78] font-normal tracking-[0.015em] text-foreground"
         >
           <span className="block">COMING</span>
-          <span className="mt-[0.06em] block">SOON</span>
+          <span className="mt-[0.09em] block">SOON</span>
         </h1>
-        <p className="m-0 leading-none font-sans text-[clamp(0.625rem,0.449rem+0.75vw,1.125rem)] tracking-[0.2em] text-foreground uppercase">
+        <p className="m-0 font-sans text-[clamp(0.625rem,0.449rem+0.75vw,1.125rem)] tracking-[0.24em] text-foreground uppercase">
           Affordable luxury womenswear
         </p>
         <a
