@@ -1,6 +1,6 @@
 # KIMHAB ORK — Coming Soon Website
 
-![KIMHAB ORK — Coming Soon](/public/kho-og.png)
+![KIMHAB ORK — Coming Soon](https://i.ibb.co/5xvqtHmg/kho-og.png)
 
 A responsive “coming soon” landing page for **KIMHAB ORK**, an affordable luxury womenswear brand based in Phnom Penh, Cambodia. The page introduces the brand, invites visitors to join its launch newsletter, and provides brand and location details.
 

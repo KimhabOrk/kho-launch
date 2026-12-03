@@ -14,8 +14,8 @@ export function ComingSoonHero() {
           <span className="block">COMING</span>
           <span className="mt-[0.06em] block">SOON</span>
         </h1>
-        <p className="m-0 max-w-screen px-2 font-sans text-[clamp(0.625rem,0.449rem+0.75vw,1.125rem)] leading-normal tracking-[0.2em] text-muted-foreground uppercase">
-          An affordable luxury womenswear
+        <p className="m-0 leading-none font-sans text-[clamp(0.625rem,0.449rem+0.75vw,1.125rem)] tracking-[0.2em] text-foreground uppercase">
+          Affordable luxury womenswear
         </p>
         <a
           className="mt-8 font-semibold inline-flex min-h-[54px] min-w-[190px] items-center justify-center border border-foreground/50 bg-card/75 px-7 font-sans text-[clamp(0.625rem,1vw,0.75rem)] tracking-[0.2em] text-foreground transition-colors duration-300 hover:border-foreground hover:bg-foreground hover:text-background focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-4 motion-reduce:transition-none"
