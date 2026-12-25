@@ -4,7 +4,7 @@ export function ComingSoonHero() {
       <div className="flex flex-1 flex-col items-center justify-center px-4 pt-4 pb-16 text-center sm:px-6 lg:px-8 md:pb-20">
         <div className="flex items-center gap-2 text-[clamp(0.625rem,0.449rem+0.75vw,1.125rem)] tracking-[0.24em] text-foreground">
           <span aria-hidden="true" className="h-px w-6 shrink-0 bg-foreground/50" />
-          <p className="m-0 leading-none uppercase">A New Era Of Luxury Fashion</p>
+          <p className="m-0 leading-none uppercase">A New Era Of High Fashion</p>
           <span aria-hidden="true" className="h-px w-6 shrink-0 bg-foreground/50" />
         </div>
         <h1
